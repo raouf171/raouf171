@@ -3,7 +3,7 @@
 
 - 🔭 I’m currently working on **graduation project**
 
-- 🌱 I’m currently learning **full-stack developement ** 
+- 🌱 I’m currently learning **LOw level systems  ** 
 
 - 📫 How to reach me **raoufbenedine@gmail.com**
 
