@@ -1,10 +1,8 @@
 <h1 align="center">Hi 👋, I'm Abderraouf</h1>
-<h3 align="center">I’m a 3rd-year Computer Science student at USTHB (ISIL) passionate about web development and turning ideas into functional, user-friendly applications. My primary focus is on becoming a skilled full-stack developer, with a keen interest in both frontend design and backend architecture — especially database systems and server-side logic. I’m currently building my skills in HTML, CSS, JavaScript, and Django, and enjoy merging creativity with technical problem-solving. When I’m not coding, you’ll find me immersed in music, movies, and gaming — all of which inspire my approach to building digital experiences</h3>
+<h3 align="center">I’m a High computing calcule student at USTHB ,  passionate about web development and turning ideas into functional, user-friendly applications. My primary focus is on becoming a skilled full-stack developer, with a keen interest in both frontend design and backend architecture — especially database systems and server-side logic. I’m currently building my skills in HTML, CSS, JavaScript, and Django, and enjoy merging creativity with technical problem-solving. When I’m not coding, you’ll find me immersed in music, movies, and gaming — all of which inspire my approach to building digital experiences</h3>
 
-- 🔭 I’m currently working on **graduation project**
 
-- 🌱 I’m currently learning **LOw level systems  ** 
-
+- 🌱 I’m currently learning **MACHINE LEARNING AND PARALLELE ARCHITECTURE
 - 📫 How to reach me **raoufbenedine@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
